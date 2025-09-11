@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/6bb4e40e9f6b4c86917039bd63d57213/artifacts
+deleted_time: 1757483783373
+end_time: 1757483591024
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 6bb4e40e9f6b4c86917039bd63d57213
+run_name: indecisive-pig-250
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757483590159
+status: 4
+tags: []
+user_id: akshat.shah

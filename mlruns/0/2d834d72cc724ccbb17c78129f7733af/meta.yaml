@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/2d834d72cc724ccbb17c78129f7733af/artifacts
+deleted_time: 1757483783372
+end_time: 1757483636008
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 2d834d72cc724ccbb17c78129f7733af
+run_name: capricious-gnat-758
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757483635396
+status: 4
+tags: []
+user_id: akshat.shah

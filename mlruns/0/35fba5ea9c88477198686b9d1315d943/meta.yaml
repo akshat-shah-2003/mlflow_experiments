@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/35fba5ea9c88477198686b9d1315d943/artifacts
+end_time: 1757483668722
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 35fba5ea9c88477198686b9d1315d943
+run_name: charming-grouse-83
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757483665893
+status: 3
+tags: []
+user_id: akshat.shah

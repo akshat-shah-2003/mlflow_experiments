@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/985187228810972379/6b714155f9094ca0bd3a3e2e70b1ad38/artifacts
+end_time: 1757488474527
+entry_point_name: ''
+experiment_id: '985187228810972379'
+lifecycle_stage: active
+run_id: 6b714155f9094ca0bd3a3e2e70b1ad38
+run_name: fun-newt-316
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757488462393
+status: 3
+tags: []
+user_id: akshat.shah

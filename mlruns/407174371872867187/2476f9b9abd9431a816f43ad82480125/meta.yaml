@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/407174371872867187/2476f9b9abd9431a816f43ad82480125/artifacts
+end_time: 1757569902868
+entry_point_name: ''
+experiment_id: '407174371872867187'
+lifecycle_stage: active
+run_id: 2476f9b9abd9431a816f43ad82480125
+run_name: bemused-ant-855
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757569886571
+status: 3
+tags: []
+user_id: akshat.shah

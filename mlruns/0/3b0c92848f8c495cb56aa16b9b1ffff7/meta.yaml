@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/3b0c92848f8c495cb56aa16b9b1ffff7/artifacts
+deleted_time: 1757483783375
+end_time: 1757483441183
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 3b0c92848f8c495cb56aa16b9b1ffff7
+run_name: mercurial-seal-529
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757483438803
+status: 4
+tags: []
+user_id: akshat.shah

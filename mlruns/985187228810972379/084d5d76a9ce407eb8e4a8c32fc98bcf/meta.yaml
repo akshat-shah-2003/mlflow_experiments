@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/985187228810972379/084d5d76a9ce407eb8e4a8c32fc98bcf/artifacts
+end_time: 1757488736893
+entry_point_name: ''
+experiment_id: '985187228810972379'
+lifecycle_stage: active
+run_id: 084d5d76a9ce407eb8e4a8c32fc98bcf
+run_name: bouncy-flea-525
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757488725386
+status: 3
+tags: []
+user_id: akshat.shah

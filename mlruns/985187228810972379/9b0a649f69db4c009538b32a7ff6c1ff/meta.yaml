@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/985187228810972379/9b0a649f69db4c009538b32a7ff6c1ff/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '985187228810972379'
+lifecycle_stage: active
+run_id: 9b0a649f69db4c009538b32a7ff6c1ff
+run_name: traveling-gnat-734
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757495313121
+status: 1
+tags: []
+user_id: akshat.shah

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/985187228810972379/36ebf06c660b40c7928a308dda7c716d/artifacts
+end_time: 1757488207762
+entry_point_name: ''
+experiment_id: '985187228810972379'
+lifecycle_stage: active
+run_id: 36ebf06c660b40c7928a308dda7c716d
+run_name: handsome-dog-935
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757488204899
+status: 4
+tags: []
+user_id: akshat.shah

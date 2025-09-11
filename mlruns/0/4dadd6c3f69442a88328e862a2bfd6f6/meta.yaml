@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/4dadd6c3f69442a88328e862a2bfd6f6/artifacts
+deleted_time: 1757483783375
+end_time: 1757483614289
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 4dadd6c3f69442a88328e862a2bfd6f6
+run_name: wistful-fowl-136
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757483613865
+status: 4
+tags: []
+user_id: akshat.shah

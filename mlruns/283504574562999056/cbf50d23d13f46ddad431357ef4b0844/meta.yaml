@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/mlops_2/mlflow_experiments/mlruns/283504574562999056/cbf50d23d13f46ddad431357ef4b0844/artifacts
+end_time: 1757485508259
+entry_point_name: ''
+experiment_id: '283504574562999056'
+lifecycle_stage: active
+run_id: cbf50d23d13f46ddad431357ef4b0844
+run_name: amusing-shad-775
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757485505381
+status: 3
+tags: []
+user_id: akshat.shah

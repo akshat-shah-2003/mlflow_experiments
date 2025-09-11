@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/0d70ad69c8b64a6aa50ec4f69f784365/artifacts
+deleted_time: 1757483783375
+end_time: 1757483286747
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 0d70ad69c8b64a6aa50ec4f69f784365
+run_name: secretive-calf-486
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757483286648
+status: 4
+tags: []
+user_id: akshat.shah

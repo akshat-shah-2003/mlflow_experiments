@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/985187228810972379/09a51d3c37f24a05a9c7551341878287/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '985187228810972379'
+lifecycle_stage: active
+run_id: 09a51d3c37f24a05a9c7551341878287
+run_name: abrasive-crab-430
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757495048754
+status: 1
+tags: []
+user_id: akshat.shah

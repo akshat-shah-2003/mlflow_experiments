@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/985187228810972379/d7fc64492a7b48b1aa76be7d7b2625a0/artifacts
+end_time: 1757485078221
+entry_point_name: ''
+experiment_id: '985187228810972379'
+lifecycle_stage: active
+run_id: d7fc64492a7b48b1aa76be7d7b2625a0
+run_name: dazzling-shark-133
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757485075337
+status: 3
+tags: []
+user_id: akshat.shah

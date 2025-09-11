@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/985187228810972379/d07bfd58d01f4169bb37a2b9165ef5ae/artifacts
+end_time: 1757488929485
+entry_point_name: ''
+experiment_id: '985187228810972379'
+lifecycle_stage: active
+run_id: d07bfd58d01f4169bb37a2b9165ef5ae
+run_name: luminous-calf-762
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757488913134
+status: 3
+tags: []
+user_id: akshat.shah

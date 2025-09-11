@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/985187228810972379/77161e0419e444ce82879b35a67aa48c/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '985187228810972379'
+lifecycle_stage: active
+run_id: 77161e0419e444ce82879b35a67aa48c
+run_name: suave-fly-226
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757496883478
+status: 1
+tags: []
+user_id: akshat.shah

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/985187228810972379/ec0738ee339944d2be3cacdbdbe49553/artifacts
+end_time: 1757488566198
+entry_point_name: ''
+experiment_id: '985187228810972379'
+lifecycle_stage: active
+run_id: ec0738ee339944d2be3cacdbdbe49553
+run_name: orderly-wren-964
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757488553127
+status: 3
+tags: []
+user_id: akshat.shah

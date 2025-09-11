@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/761187666469184402/cb5000fbcd8f452fad94519b4b43ea2f/artifacts
+end_time: 1757485834992
+entry_point_name: ''
+experiment_id: '761187666469184402'
+lifecycle_stage: active
+run_id: cb5000fbcd8f452fad94519b4b43ea2f
+run_name: fortunate-shoat-299
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757485832236
+status: 3
+tags: []
+user_id: akshat.shah

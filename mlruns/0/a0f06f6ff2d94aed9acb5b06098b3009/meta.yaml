@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/a0f06f6ff2d94aed9acb5b06098b3009/artifacts
+end_time: 1757484845789
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: a0f06f6ff2d94aed9acb5b06098b3009
+run_name: melodic-turtle-626
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757484842796
+status: 3
+tags: []
+user_id: akshat.shah

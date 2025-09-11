@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/5ea097e4280b4fd3a76e1500b6658b16/artifacts
+end_time: 1757483202466
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 5ea097e4280b4fd3a76e1500b6658b16
+run_name: aged-cub-722
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757483202355
+status: 3
+tags: []
+user_id: akshat.shah
